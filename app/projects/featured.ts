@@ -15,7 +15,14 @@ export const featuredProjects: FeaturedProject[] = [
     liveUrl: "https://bibek-job-tracker.vercel.app",
     githubUrl: "https://github.com/bibek2141/job-tracker",
   },
-  ,
+  {
+    name: "Portfolio & Guestbook",
+    description:
+      "This site. Server components, dynamic routes, server actions, and a Neon Postgres guestbook with live entries.",
+    tech: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
+    liveUrl: "https://nextjs-lab-five.vercel.app",
+    githubUrl: "https://github.com/bibek2141/nextjs-lab",
+  },
   {
     name: "Movies2Watch",
     description:

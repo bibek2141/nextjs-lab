@@ -14,7 +14,7 @@ export default function ProjectList({ repos }: { repos: Repo[] }) {
   const [query, setQuery] = useState("");
 
   const filtered = repos.filter((repo) =>
-    repo.name.toLowerCase().includes(query.toLowerCase()),
+    repo.name.toLowerCase().includes(query.toLowerCase()) || repo.description?.toLowerCase().includes(query.toLowerCase()),
   );
 
   return (

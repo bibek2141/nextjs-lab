@@ -8,13 +8,14 @@ export type FeaturedProject = {
 
 export const featuredProjects: FeaturedProject[] = [
   {
-    name: "Portfolio & Guestbook",
+    name: "Job Application Tracker",
     description:
-      "This site. Server components, dynamic routes, server actions, and a Neon Postgres guestbook with live entries.",
-    tech: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
-    liveUrl: "https://nextjs-lab-five.vercel.app",
-    githubUrl: "https://github.com/bibek2141/nextjs-lab",
+      "Full-stack tracker for job applications with status pipeline, salary ranges, and dashboard stats. Demo data; real tracker runs privately.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
+    liveUrl: "https://bibek-job-tracker.vercel.app",
+    githubUrl: "https://github.com/bibek2141/job-tracker",
   },
+  ,
   {
     name: "Movies2Watch",
     description:

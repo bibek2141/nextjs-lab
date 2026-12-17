@@ -4,7 +4,7 @@ import { Suspense } from "react";
 export async function generateStaticParams() {
   const res = await fetch(
     "https://api.github.com/users/bibek2141/repos?sort=updated",
-    { next: { revalidate: 3600 } }
+    { next: { revalidate: 3600 } },
   );
   const repos = await res.json();
   return repos.map((repo: { name: string }) => ({ name: repo.name }));
@@ -51,10 +51,15 @@ export default function ProjectDetail({
 }) {
   return (
     <main className="min-h-screen bg-zinc-950 text-zinc-100 p-8">
-      <Link href="/projects" className="text-sm text-emerald-400 hover:underline">
+      <Link
+        href="/projects"
+        className="text-sm text-emerald-400 hover:underline"
+      >
         ← All projects
       </Link>
-      <Suspense fallback={<p className="mt-4 text-zinc-400">Loading project…</p>}>
+      <Suspense
+        fallback={<p className="mt-4 text-zinc-400">Loading project…</p>}
+      >
         <ProjectDetailContent params={params} />
       </Suspense>
     </main>

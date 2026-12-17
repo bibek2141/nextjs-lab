@@ -11,6 +11,7 @@ type Repo = {
 export default async function Projects() {
   const res = await fetch(
     "https://api.github.com/users/bibek2141/repos?sort=updated",
+    { next: { revalidate: 3600 } },
   );
   const repos: Repo[] = await res.json();
 

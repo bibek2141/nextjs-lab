@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 import { useState } from "react";
 
@@ -30,10 +31,9 @@ export default function ProjectList({ repos }: { repos: Repo[] }) {
       </p>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         {filtered.map((repo) => (
-          <a
+          <Link
             key={repo.id}
-            href={repo.html_url}
-            target="_blank"
+            href={`/projects/${repo.name}`}
             className="rounded-xl border border-zinc-800 p-4 hover:border-emerald-400 transition"
           >
             <h2 className="font-semibold">{repo.name}</h2>
@@ -43,7 +43,7 @@ export default function ProjectList({ repos }: { repos: Repo[] }) {
             {repo.language && (
               <p className="mt-2 text-xs text-emerald-400">{repo.language}</p>
             )}
-          </a>
+          </Link>
         ))}
       </div>
     </div>

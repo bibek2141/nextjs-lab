@@ -29,12 +29,20 @@ export default function Home() {
             </span>
           ))}
         </div>
-        <Link
-          href="/projects"
-          className="mt-8 inline-block rounded-full bg-emerald-400 px-5 py-2 font-medium text-zinc-950 hover:bg-emerald-300 transition"
-        >
-          View projects →
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-4">
+          <Link
+            href="/projects"
+            className="mt-8 inline-block rounded-full bg-emerald-400 px-5 py-2 font-medium text-zinc-950 hover:bg-emerald-300 transition"
+          >
+            View projects →
+          </Link>
+          <Link
+            href="/contact"
+            className="mt-8 inline-block rounded-full bg-emerald-400 px-5 py-2 font-medium text-zinc-950 hover:bg-emerald-300 transition"
+          >
+            Contact Me →
+          </Link>
+        </div>
       </div>
     </main>
   );

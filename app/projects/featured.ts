@@ -31,20 +31,6 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/Movies2Watch",
   },
   {
-    name: "Weather App",
-    description:
-      "Hourly weather forecast app showing temperature every 3 hours for the next 21 hours.",
-    tech: ["Node.js", "Express", "EJS"],
-    githubUrl: "https://github.com/bibek2141/weatherAppProject",
-  },
-  {
-    name: "AI Codebase Explainer",
-    description:
-      "Tool that simplifies and explains unfamiliar codebases with AI.",
-    tech: ["TypeScript", "AI APIs"],
-    githubUrl: "https://github.com/bibek2141/ai-codebase-explainer",
-  },
-  {
     name: "Soccer App",
     description:
       "Full-stack soccer application with separate frontend and C# backend.",

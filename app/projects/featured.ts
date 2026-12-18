@@ -28,6 +28,7 @@ export const featuredProjects: FeaturedProject[] = [
     description:
       "Movie discovery app with live data, search, and detail views.",
     tech: ["JavaScript", "REST APIs"],
+    liveUrl: "https://movies2watch.netlify.app",
     githubUrl: "https://github.com/bibek2141/Movies2Watch",
   },
   {

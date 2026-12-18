@@ -26,7 +26,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     name: "Portfolio",
     description:
-      "This site. Server components, dynamic routes, server actions, and a Neon Postgres guestbook with live entries.",
+      "This site. Next.js App Router with server components, dynamic project routes pulling live GitHub data, and a server-actions contact form. Deployed on Vercel.",
     tech: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
     liveUrl: "https://bibeka-portfolio.vercel.app/",
     githubUrl: "https://github.com/bibek2141/nextjs-lab",

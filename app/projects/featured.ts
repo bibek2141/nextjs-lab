@@ -62,12 +62,5 @@ export const featuredProjects: FeaturedProject[] = [
     tech: ["JavaScript", "REST APIs"],
     liveUrl: "https://movies2watch.netlify.app",
     githubUrl: "https://github.com/bibek2141/Movies2Watch",
-  },
-  {
-    name: "Soccer App",
-    description:
-      "Full-stack soccer application with separate frontend and C# backend.",
-    tech: ["C#", "JavaScript"],
-    githubUrl: "https://github.com/bibek2141/soccer-app-front-end",
-  },
+  }
 ];

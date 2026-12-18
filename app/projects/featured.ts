@@ -16,6 +16,14 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/job-tracker",
   },
   {
+    name: "AI Codebase Explainer",
+    description:
+      "Paste any GitHub repo and get a streamed architecture explanation. Fetches the file tree and key files via GitHub's API, grounds an LLM prompt in them, streams the analysis with rate limiting.",
+    tech: ["Next.js", "TypeScript", "Vercel AI SDK", "Gemini"],
+    liveUrl: "https://bibek-ai-codebase-explainer-bay.vercel.app",
+    githubUrl: "https://github.com/bibek2141/ai-codebase-explainer",
+  },
+  {
     name: "Portfolio & Guestbook",
     description:
       "This site. Server components, dynamic routes, server actions, and a Neon Postgres guestbook with live entries.",

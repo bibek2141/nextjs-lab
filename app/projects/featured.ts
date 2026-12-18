@@ -24,11 +24,11 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/ai-codebase-explainer",
   },
   {
-    name: "Portfolio & Guestbook",
+    name: "Portfolio",
     description:
       "This site. Server components, dynamic routes, server actions, and a Neon Postgres guestbook with live entries.",
     tech: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
-    liveUrl: "https://nextjs-lab-five.vercel.app",
+    liveUrl: "https://bibeka-portfolio.vercel.app/",
     githubUrl: "https://github.com/bibek2141/nextjs-lab",
   },
   {

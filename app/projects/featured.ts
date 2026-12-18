@@ -32,6 +32,14 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/fpl-live",
   },
   {
+    name: "Orders Dashboard",
+    description:
+      "E-commerce analytics dashboard: KPI cards, 30-day revenue chart, and a searchable, filterable, sortable orders table with pagination. Server-computed metrics, client-side table state.",
+    tech: ["Next.js", "TypeScript", "Recharts", "Tailwind"],
+    liveUrl: "https://bibek-orders-dashboard.vercel.app",
+    githubUrl: "https://github.com/bibek2141/orders-dashboard",
+  },
+  {
     name: "Portfolio",
     description:
       "This site. Next.js App Router with server components, dynamic project routes pulling live GitHub data, and a server-actions contact form. Deployed on Vercel.",

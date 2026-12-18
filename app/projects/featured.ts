@@ -24,13 +24,13 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/ai-codebase-explainer",
   },
   {
-  name: "FPL Live",
-  description:
-    "Live Fantasy Premier League dashboard: searchable players, fixtures, auto-refreshing live points, your own team and league standings. Server routes merge the official FPL API; client polls every 60s during matches.",
-  tech: ["Next.js", "TypeScript", "REST APIs", "Polling"],
-  liveUrl: "https://fpl-live-xi.vercel.app",
-  githubUrl: "https://github.com/bibek2141/fpl-live",
-},
+    name: "FPL Live",
+    description:
+      "Live Fantasy Premier League dashboard: searchable players, fixtures, auto-refreshing live points, your own team and league standings. Server routes merge the official FPL API; client polls every 60s during matches.",
+    tech: ["Next.js", "TypeScript", "REST APIs", "Polling"],
+    liveUrl: "https://fpl-live-xi.vercel.app",
+    githubUrl: "https://github.com/bibek2141/fpl-live",
+  },
   {
     name: "Portfolio",
     description:

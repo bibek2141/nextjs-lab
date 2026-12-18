@@ -89,7 +89,7 @@ export default function Home() {
           </p>
           <p>
             My core stack is TypeScript, Angular, C#, and SQL Server, with React
-            and Next.js growing fast — this site is built with them. I&apos;ve
+            and Next.js growing fast, this site is built with them. I&apos;ve
             modernized legacy applications, built high-volume services
             processing 50,000+ messages daily, and cut data load times by 40%
             through query optimization.

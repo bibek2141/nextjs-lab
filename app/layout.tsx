@@ -25,9 +25,6 @@ export default function RootLayout({
               <Link href="/projects" className="hover:text-emerald-400">
                 Projects
               </Link>
-              <Link href="/guestbook" className="hover:text-emerald-400">
-                Guestbook
-              </Link>
               <Link href="/contact" className="hover:text-emerald-400">
                 Contact
               </Link>

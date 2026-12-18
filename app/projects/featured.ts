@@ -40,6 +40,14 @@ export const featuredProjects: FeaturedProject[] = [
     githubUrl: "https://github.com/bibek2141/orders-dashboard",
   },
   {
+  name: "Tasks API (Azure)",
+  description:
+    "ASP.NET Core REST API with EF Core and Neon Postgres, deployed to Azure App Service. GitHub Actions CI/CD on every push, connection string in Azure app settings, CORS enabled for frontend clients.",
+  tech: ["C#", ".NET 10", "EF Core", "Azure", "GitHub Actions"],
+  liveUrl: "https://bibek-tasks-api-gvb4gag7bgeudwfm.westus3-01.azurewebsites.net/api/tasks",
+  githubUrl: "https://github.com/bibek2141/tasks-api",
+  },
+  {
     name: "Portfolio",
     description:
       "This site. Next.js App Router with server components, dynamic project routes pulling live GitHub data, and a server-actions contact form. Deployed on Vercel.",
